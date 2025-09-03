@@ -1,0 +1,23 @@
+@import "../../styles/responsive.css";
+.bigChartBox {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.bigChartBox h1 {
+  /* Responsive font-size applied below */
+}
+
+@media screen and (max-width: 1400px) {
+  .bigChartBox h1 {
+    font-size: 24px;
+  }
+}
+
+.bigChartBox .chart {
+  width: 100%;
+  height: 300px;
+}
