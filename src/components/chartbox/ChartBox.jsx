@@ -5,6 +5,7 @@ import { Line, LineChart, ResponsiveContainer, Tooltip } from "recharts";
 const ChartBox = (props) => {
   return (
     <div className="chartBox">
+      {/* Left side info */}
       <div className="boxInfo">
         <div className="title">
           <img src={props.icon} alt="" />
@@ -15,9 +16,11 @@ const ChartBox = (props) => {
           View all
         </Link>
       </div>
+
+      {/* Right side chart */}
       <div className="chartInfo">
         <div className="chart">
-          <ResponsiveContainer width="99%" height="100%">
+          <ResponsiveContainer width="100%" height="100%">
             <LineChart data={props.chartData}>
               <Tooltip
                 contentStyle={{ background: "transparent", border: "none" }}
