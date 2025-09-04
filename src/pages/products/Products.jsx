@@ -1,5 +1,5 @@
 import { useState } from "react";
-import "./Products.css";
+import "./products.css";
 import DataTable from "../../components/dataTable/DataTable";
 import Add from "../../components/add/Add";
 import {products} from "../../../data"
