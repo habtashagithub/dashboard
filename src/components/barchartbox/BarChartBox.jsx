@@ -1,6 +1,6 @@
 import React from "react";
 import { Bar, BarChart, ResponsiveContainer, Tooltip } from "recharts";
-import "./barChartBox.css";
+import "./barchartBox.css";
 
 const BarChartBox = (props) => {
   return (
