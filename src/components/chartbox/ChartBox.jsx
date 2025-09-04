@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import "./chartBox.css";
+import "./chartbox.css";
 import { Line, LineChart, ResponsiveContainer, Tooltip } from "recharts";
 
 const ChartBox = (props) => {
