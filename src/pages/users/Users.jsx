@@ -1,5 +1,5 @@
 import { DataGrid } from "@mui/x-data-grid";
-import DataTable from "../../components/dataTable/DataTable";
+import DataTable from "../../components/datatable/DataTable";
 import Add from "../../components/add/Add"
 import "./users.css";
 import { useState } from "react";

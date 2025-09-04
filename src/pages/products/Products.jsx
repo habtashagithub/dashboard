@@ -1,6 +1,6 @@
 import { useState } from "react";
 import "./products.css";
-import DataTable from "../../components/dataTable/DataTable";
+import DataTable from "../../components/datatable/DataTable";
 import Add from "../../components/add/Add";
 import {products} from "../../../data"
 const columns = [
@@ -11,7 +11,7 @@ const columns = [
     width: 100,
     renderCell: (params) => <img src={params.row.img || "/noavatar.png"} alt="" />,
   },
-  { field: "title", headerName: "Title", width: 250 },
+  { field: "title", headerName: "TitleS", width: 250 },
   { field: "color", headerName: "Color", width: 150 },
   { field: "price", headerName: "Price", width: 200 },
   { field: "producer", headerName: "Producer", width: 200 },
